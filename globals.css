@@ -1,0 +1,76 @@
+
+:root{
+	--color-bg-gradient-from: #2A664D;
+	--color-bg-gradient-to: #0E3523;
+	--color-surface-200: #4E4336;
+	--color-surface-400: #342C23;
+	--color-surface-600: #1A1A1A;
+	--color-text-primary: #D5C7AC;
+	--color-text-secondary: #796855;
+	--color-border: #212526;
+	--color-primary: #58402F;
+	--color-secondary: #796855;
+	--color-accent-yellow-200: #BAAC91;
+	--color-accent-yellow-400: #FFD966;
+	--color-accent-yellow-600: #8D692B;
+	--color-success: #96AA91;
+	--color-warning: #BA7C64;
+	--color-error: #7D2827;
+}
+body {
+	min-height: 100vh;
+	background:
+		repeating-linear-gradient(
+		-45deg,
+		var(--color-accent-yellow-600) 0 5px,
+		transparent 1px 100px
+		),
+		repeating-linear-gradient(
+		45deg,
+		var(--color-accent-yellow-600) 0 5px,
+		transparent 1px 100px
+		),
+		radial-gradient(
+		var(--color-bg-gradient-from),
+		var(--color-bg-gradient-to)
+		);
+	background-repeat: repeat, repeat, no-repeat;
+	background-size: auto, auto, cover;
+}
+
+h3{
+	color: var(--color-text-primary);
+}
+img{
+	border-radius: 10px;
+}
+.card{
+	padding: 1rem;
+	background-color: var(--color-surface-600);
+	color: var(--color-text-secondary);
+	border: 0px;
+	border-radius: 10px;
+	box-shadow: 0px 12px 25px #000000;
+}
+
+
+.card-secondary{
+	padding: 1rem;
+	background-color: var(--color-surface-400);
+	color: var(--color-text-secondary);
+	border: 0px;
+	border-radius: 10px;
+	box-shadow: 0px 12px 25px #000000;
+}
+.btn{
+	background-color: var(--color-surface-400);
+	color: var(--color-text-primary);
+	border: 0px;
+	border-radius: 10px;
+}
+.btn:hover{
+	background: 
+		linear-gradient(var(--color-accent-yellow-400),
+						var(--color-accent-yellow-600));
+}
+
